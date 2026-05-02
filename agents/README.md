@@ -10,3 +10,13 @@ This folder contains specialized analytics agents:
 - Data Quality Agent
 
 Each agent has its own `README.md` with scope, inputs, outputs, and responsibilities.
+
+## How to test
+
+Run:
+
+```bash
+python3 agents/test_agents.py
+```
+
+For full test instructions, see `agents/TESTING.md`.
